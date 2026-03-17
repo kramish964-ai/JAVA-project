@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+div{ text-align: center;
+display: flex;
+justify-content: center;
+}
+
+.para
+{text-align: center;
+display: flex;
+justify-content: center;
+font-family: 'Times New Roman', Times, serif;
+font-size: medium;
+font-style:italic;
+font-size: 20px;
+}
+.parag{
+text-align: center;
+display: flex;
+justify-content: center;
+font-family: 'Times New Roman', Times, serif;
+font-size: medium;
+font-style:italic;
+font-size: 20px
+}
+
+
+
+body{
+    background-color: rgb(91, 98, 134);
+    text-align: center;
+}
+h1{font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+    font-style: italic;
+}
+
+p{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+    font-style: italic;
+}
+
+button{
+ 
+    margin-top: 20px;
+font-family: 'Times New Roman', Times, serif;
+font-size: medium;
+font-style:italic;
+padding: 10px;
+background-color: burlywood;
+border-radius: 10px;
+}
+
+button:hover{
+    background-color: rgb(141, 231, 235);
+    transition:ease-in-out;
+    transform: 0.5s;
+}
+#myImage{
+    margin-top: 20px;
+}
